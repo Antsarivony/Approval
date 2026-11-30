@@ -4,3 +4,4 @@ BTC Captcher|https://github.com/Antsarivony/Crypto/releases/download/Crypto/defa
 Ltc Doge Dgt|https://github.com/Antsarivony/Crypto/releases/download/Crypto/default.generator
 BitcoTask|https://github.com/Antsarivony/Crypto/releases/download/Crypto/default.bitcotask
 EARNIKA|https://github.com/Antsarivony/Crypto/releases/download/Crypto/default.ernikabot
+AFREE|https://github.com/Antsarivony/Crypto/releases/download/Crypto/default.afree
